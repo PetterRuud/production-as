@@ -44,10 +44,13 @@ main {
 }
 
 .logo {
-  display: block;
+  margin: 0;
+  line-height: 0;
+}
+
+.logo img {
   width: 4.5rem;
   height: auto;
-  margin: 0 auto 1.5rem;
 }
 
 .mark {
@@ -210,6 +213,14 @@ hr {
 .get.is-disabled:hover {
   background: none;
   color: var(--muted);
+}
+
+.footer {
+  margin-top: 3rem;
+  color: var(--muted);
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: 0.8rem;
+  letter-spacing: 0.01em;
 }
 
 @media (max-width: 40rem) {
